@@ -1,0 +1,61 @@
+### 0.2.13.7 (2011/08/25)
+* Now requires the Visual Studio 2010 SP1 (x86) redist.
+* Fixes some crashes and memory leaks, especially when the profile directory is in a path with fancy characters.
+* Experimental CUI toolbar, may be unstable.
+* New default effect file for the Direct3D9 frontend, new shader editor integrated.
+* Effects are now per-instance and edited through the configuration dialog for the element/panel.
+* The database now leverages LZMA compression for the waveforms, resulting in significant space savings.
+* Frontends separated into separate DLLs, which should be in the same directory as the component.
+* Experimental feature which exports audio data to the clipboard when holding Ctrl and dragging the seekbar slider.
+* Advanced preferences item for adjusting the display update rate of the seekbars.
+* Support for flipping the waveform.
+* Much much more.
+
+### 0.2.12 (2010/04/24)
+* Hide tooltip when dragging outside acceptable area.
+* Change in archive format, effect is now kept inside the DLL and extracted to profile directory on launch, if no effect file exists there already.
+* Effects will only be loaded from profile directory now, if you have the effects directory in the application directory, move it to the profile directory (somewhere in the roaming application data, to get there, navigate to _%APPDATA%\foobar2000\effects_ or use the hidden [hold shift] _Browse configuration folder_ command on the file menu).
+
+### 0.2.11 (2010/04/24)
+* Tooltip appears when dragging to indicate target time.
+
+### 0.2.10 (2010/04/22)
+* Added advanced preference to omit tracks not in media library from scans.
+
+### 0.2.9 (2010/04/22)
+* Fail gracefully when some of the D3DX DLLs are missing, as some people can't install the redist properly.
+* Fallback more properly to GDI on frontend creation failures.
+* Placeholder waveform now has all channels present.
+
+### 0.2.8 (2010/04/21)
+* Fixed rare device loss when drawing.
+
+### 0.2.7 (2010/04/19)
+* Filter out any rogue code units (high bytes) in effect source.
+* Load effect source manually to avoid paths with silly glyphs in them.
+
+### 0.2.6 (2010/04/18)
+* Added advanced preference for maximum number of scanning threads.
+* Fixed scaling and clamping for integer texture formats.
+* Code foundation for seeking tooltip, nothing displayed yet.
+
+### 0.2.5 (2010/04/06)
+* Fixed long configuration dialog load time.
+* Waveform backbuffer does not stretch in an ugly way anymore in Direct3D mode on resize/maximize.
+
+### 0.2.4 (2010/04/06)
+* Crash less on track/state change while Direct3D device is lost.
+
+### 0.2.3 (2010/04/06)
+* Fixed the blocking on track change and 100% CPU when display is locked or some game are running.
+
+### 0.2.2 (2010/04/06)
+* Fixed a rather nasty data clobbering occurring if shutting down while scanning.
+
+### 0.2.1 (2010/04/03)
+* Ignore more last.fm stuff.
+
+### 0.2.0 (2010/04/01)
+* First public release in a good while, lots of fun stuff, including the interim unreleased releases 0.1.12 to 0.1.14.
+* Added menu item for rescanning all tracks in waveform database.
+* Moved menu items to separate Waveform Seekbar group under Library.
