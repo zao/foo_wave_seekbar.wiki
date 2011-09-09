@@ -1,4 +1,4 @@
-Welcome to the foo_wave_seekbar wiki!
+Welcome to the Waveform Seekbar wiki!
 
-[[Changelog]]
-[Downloads and forum links](http://www.foobar2000.org/components/view/foo_wave_seekbar)
+* [[Changelog]]
+* [Downloads and forum links](http://www.foobar2000.org/components/view/foo_wave_seekbar)
