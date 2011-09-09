@@ -1,3 +1,7 @@
+### 0.2.13.8 (2011/09/09)
+* Does not cache the LZMA encoders between encodings, caused a 400 MiB commit footprint per thread.
+* Reduced LZMA compression level to reduce memory footprint while retaining the same amount of compression.
+
 ### 0.2.13.7 (2011/08/25)
 * Now requires the Visual Studio 2010 SP1 (x86) redist.
 * Fixes some crashes and memory leaks, especially when the profile directory is in a path with fancy characters.
