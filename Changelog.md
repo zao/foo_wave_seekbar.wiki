@@ -1,3 +1,8 @@
+### 0.2.13.9 (2011/09/09)
+* Direct3D9 now updates at 100 Hz (typically capped by vsync) instead of 10 Hz.
+* Frontend settings button now has the right enabled state depending on the frontend selected.
+* Extract/Remove context menu commands are now under Utilities.
+
 ### 0.2.13.8 (2011/09/09)
 * Does not cache the LZMA encoders between encodings, caused a 400 MiB commit footprint per thread.
 * Reduced LZMA compression level to reduce memory footprint while retaining the same amount of compression.
