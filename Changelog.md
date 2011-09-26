@@ -1,3 +1,11 @@
+### 0.2.13.11 (2011/09/26)
+* Fixed eternal analysis for tracks of particular kinds of length.
+* Removed meta-hook for channel count, caused horrible overall performance.
+* Using a static VC10 runtime, size grew by around 600 KiB as a result.
+
+### 0.2.13.10 (2011/09/11)
+* Silence padding done in smaller chunks to avoid blowing up on tracks that lie a lot about their length.
+
 ### 0.2.13.9 (2011/09/09)
 * Direct3D9 now updates at 100 Hz (typically capped by vsync) instead of 10 Hz.
 * Frontend settings button now has the right enabled state depending on the frontend selected.
