@@ -1,3 +1,6 @@
+### 0.2.13.12 (2011/09/27)
+* Fix crash in effect editor on some configurations, caused by careless usage of the STL.
+
 ### 0.2.13.11 (2011/09/26)
 * Fixed eternal analysis for tracks of particular kinds of length.
 * Removed meta-hook for channel count, caused horrible overall performance.
