@@ -1,3 +1,6 @@
+### 0.2.13.13 (2011/09/30)
+* The padding fix in 0.2.13.10 led to negative allocations for tracks that are longer than they promise. The extra few samples are ignored.
+
 ### 0.2.13.12 (2011/09/27)
 * Fix crash in effect editor on some configurations, caused by careless usage of the STL.
 
