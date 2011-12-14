@@ -1,3 +1,12 @@
+### 0.2.14.2 (2011/12/14)
+* Downmixing of the channels on the right side was flawed, rescans of any waveforms made with analysis downmixing enabled is recommended.
+
+### 0.2.14.1 (2011/xx/xx)
+* Sample rate query compatibility fix for legacy DSD/SACD decoder plugins.
+
+### 0.2.14 (2011/xx/xx)
+* Disabled Direct2D debugging.
+
 ### 0.2.13.13 (2011/09/30)
 * The padding fix in 0.2.13.10 led to negative allocations for tracks that are longer than they promise. The extra few samples are ignored.
 
