@@ -1,3 +1,7 @@
+### 0.2.15 (2012/01/17)
+* Some non-fatal bugs revealed by static analysis were fixed, stack usage should be less prominent now.
+* Forcing user-initiated scans via the preferences option now works.
+
 ### 0.2.14.2 (2011/12/14)
 * Downmixing of the channels on the right side was flawed, rescans of any waveforms made with analysis downmixing enabled is recommended.
 
