@@ -1,3 +1,7 @@
+### 0.2.16 (2012/02/22)
+* Honor abort callbacks in the case where inputs do not.
+* Initialize the waveform state properly when creating elements during playback.
+
 ### 0.2.15 (2012/01/17)
 * Some non-fatal bugs revealed by static analysis were fixed, stack usage should be less prominent now.
 * Forcing user-initiated scans via the preferences option now works.
