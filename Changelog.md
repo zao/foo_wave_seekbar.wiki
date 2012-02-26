@@ -1,3 +1,8 @@
+### 0.2.17 (2012/02/26)
+* Avoid crash when falling back to the GDI frontend.
+* Built against Boost 1.49.0.
+* Built with Scintilla 3.0.3.
+
 ### 0.2.16 (2012/02/22)
 * Honor abort callbacks in the case where inputs do not.
 * Initialize the waveform state properly when creating elements during playback.
