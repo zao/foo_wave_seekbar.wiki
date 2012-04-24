@@ -1,3 +1,9 @@
+### 0.2.21 (2012/04/24)
+* Works around crash when resuming from sleep/hibernation when using the D3D9 frontend.
+
+### 0.2.20, 0.2.19
+* Unreleased versions with broken screenshot functionality.
+
 ### 0.2.18 (2012/03/10)
 * Menu commands work before playback is started.
 
