@@ -1,3 +1,7 @@
+### 0.2.23 (2012/06/10)
+* Downmix 5.0 channel content somewhat decently.
+* Fall-back naïve downmixing for other unsupported channel configurations.
+
 ### 0.2.21 (2012/04/24)
 * Works around crash when resuming from sleep/hibernation when using the D3D9 frontend.
 
