@@ -1,3 +1,9 @@
+### 0.2.25 (2012/07/02)
+* Change per-instance configuration backend away from Boost.Serialization. Settings will not be downgradable.
+
+### 0.2.24 (2012/07/02)
+* Unreleased.
+
 ### 0.2.23 (2012/06/10)
 * Downmix 5.0 channel content somewhat decently.
 * Fall-back naïve downmixing for other unsupported channel configurations.
