@@ -1,3 +1,6 @@
+### 0.2.26 (2012/07/07)
+* Avoid analysis stalling on tracks longer than a day.
+
 ### 0.2.25 (2012/07/02)
 * Change per-instance configuration backend away from Boost.Serialization. Settings will not be downgradable.
 
