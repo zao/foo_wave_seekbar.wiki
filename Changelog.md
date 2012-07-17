@@ -1,3 +1,6 @@
+### 0.2.27 (2012/07/17)
+* Gracefully refuse analysis of tracks longer than a month.
+
 ### 0.2.26 (2012/07/07)
 * Avoid analysis stalling on tracks longer than a day.
 
