@@ -31,7 +31,7 @@
 
 ### 0.2.17 (2012/02/26)
 * Avoid crash when falling back to the GDI frontend.
-* Built against Boost 1.49.0.https://github.com/zao/foo_wave_seekbar/wiki/Changelog
+* Built against Boost 1.49.0.
 * Built with Scintilla 3.0.3.
 
 ### 0.2.16 (2012/02/22)
