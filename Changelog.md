@@ -1,3 +1,9 @@
+### 0.2.28 (2012/11/05)
+* Compatible with Windows 8 SDK and VS2012 compiler, not currently used.
+* Ensure that seekbar storage is properly shaped to work around broken inputs.
+* Remove some dependencies on D3DX.
+* Only load DLLs when looking for frontends.
+
 ### 0.2.27 (2012/07/17)
 * Gracefully refuse analysis of tracks longer than a month.
 
