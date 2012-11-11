@@ -1,3 +1,6 @@
+### 0.2.29 (2012/11/11)
+* Handle lost devices for Direct2D, fixes frozen display after locking/suspending Windows 8.
+
 ### 0.2.28 (2012/11/05)
 * Compatible with Windows 8 SDK and VS2012 compiler, not currently used.
 * Ensure that seekbar storage is properly shaped to work around broken inputs.
