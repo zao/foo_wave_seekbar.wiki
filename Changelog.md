@@ -1,3 +1,7 @@
+### 0.2.30 (2013/03/22)
+* Analysis code should be significantly faster.
+* Add mode to downmix display to stereo in addition to keeping display as-is or mixing to mono.
+
 ### 0.2.29 (2012/11/11)
 * Handle lost devices for Direct2D, fixes frozen display after locking/suspending Windows 8.
 
