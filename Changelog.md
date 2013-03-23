@@ -1,3 +1,7 @@
+### 0.2.30.1 (2013/03/23)
+* Fix migration code for legacy settings.
+* Workaround eternal scan bug.
+
 ### 0.2.30 (2013/03/22)
 * Analysis code should be significantly faster.
 * Add mode to downmix display to stereo in addition to keeping display as-is or mixing to mono.
