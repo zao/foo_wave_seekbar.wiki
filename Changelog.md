@@ -1,3 +1,6 @@
+### 0.2.31 (2013/03/24)
+* Rewrite scan logic to cope with tracks having strange and unpredictable lengths, once and for all.
+
 ### 0.2.30.1 (2013/03/23)
 * Fix migration code for legacy settings.
 * Workaround eternal scan bug.
