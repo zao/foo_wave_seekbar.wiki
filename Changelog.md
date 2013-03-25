@@ -1,3 +1,11 @@
+### 0.2.33 (2013/03/26)
+* Removed a job debug output file (profile/seekbar-jobs.log) created by the last few versions.
+* Defer mass-enqueue/remove operations to run on the worker thread instead of blocking the GUI. May delay shutdown until fully processed if exiting immediately.
+
+### 0.2.32 (2013/03/24)
+* Discard LFE channel when downmixing, it's just in the way.
+* Fix accidental time-based attenuation for RMS analysis.
+
 ### 0.2.31 (2013/03/24)
 * Rewrite scan logic to cope with tracks having strange and unpredictable lengths, once and for all.
 
