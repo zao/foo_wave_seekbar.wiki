@@ -1,3 +1,7 @@
+### 0.2.34 (2013/04/03)
+* [Report incremental scan progress](https://github.com/zao/foo_wave_seekbar/commit/c73e1c5f7c84edef0250abe4fe803d7d2cb2d32b) (requires advanced setting, defaults to false)
+* [Expose peak information to effect](https://github.com/zao/foo_wave_seekbar/commit/93571096bdb8502c2aa18039cb69a942a059a71d) (requires effect modification, see link)
+
 ### 0.2.33 (2013/03/26)
 * Removed a job debug output file (profile/seekbar-jobs.log) created by the last few versions.
 * Defer mass-enqueue/remove operations to run on the worker thread instead of blocking the GUI. May delay shutdown until fully processed if exiting immediately.
