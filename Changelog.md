@@ -1,3 +1,6 @@
+### 0.2.35 (2013/05/04)
+* [Fix chunk discard bug and overlong waveform bug](https://github.com/zao/foo_wave_seekbar/commit/0e48403f1fc436b02192a10038ab105cee7e0013), regenerating your waveform signatures is **strongly** recommended to resolve any artifacts/inconsistencies caused by these bugs.
+
 ### 0.2.34 (2013/04/03)
 * [Report incremental scan progress](https://github.com/zao/foo_wave_seekbar/commit/c73e1c5f7c84edef0250abe4fe803d7d2cb2d32b) (requires advanced setting, defaults to false)
 * [Expose peak information to effect](https://github.com/zao/foo_wave_seekbar/commit/93571096bdb8502c2aa18039cb69a942a059a71d) (requires effect modification, see link)
