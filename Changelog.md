@@ -1,6 +1,10 @@
 ### 0.2.35 (2013/05/04)
 * [Fix chunk discard bug and overlong waveform bug](https://github.com/zao/foo_wave_seekbar/commit/0e48403f1fc436b02192a10038ab105cee7e0013), regenerating your waveform signatures is **strongly** recommended to resolve any artifacts/inconsistencies caused by these bugs.
 * Building with Visual Studio 2012 Update 1 (well, 2, but who's counting).
+* [Add time parameters to effects](https://github.com/zao/foo_wave_seekbar/commit/65e1b333e5f20a9f5ad42eb416afeae435d3a04e), with three new semantics for Direct3D9 effects:
+  * `TRACKTIME` -- track position in seconds
+  * `TRACKDURATION` -- track duration in seconds
+  * `REALTIME` -- time since an arbitrary early reference point
 
 ### 0.2.34 (2013/04/03)
 * [Report incremental scan progress](https://github.com/zao/foo_wave_seekbar/commit/c73e1c5f7c84edef0250abe4fe803d7d2cb2d32b) (requires advanced setting, defaults to false)
