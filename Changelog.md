@@ -5,6 +5,7 @@
 ### 0.2.35 (2013/05/03)
 * [Fix chunk discard bug and overlong waveform bug](https://github.com/zao/foo_wave_seekbar/commit/0e48403f1fc436b02192a10038ab105cee7e0013), regenerating your waveform signatures is **strongly** recommended to resolve any artifacts/inconsistencies caused by these bugs.
 * Building with Visual Studio 2012 Update 1 (well, 2, but who's counting).
+This means that it's now required to have the [Visual Studio 2012 Update 1 (x86) runtime](http://go.microsoft.com/?linkid=9815734) installed on the target system, or [deployed privately](http://www.acc.umu.se/~zao/public/VisualStudio2012-Update2-x86-runtime.zip) into the foobar2000 directory.
 * [Add time parameters to effects](https://github.com/zao/foo_wave_seekbar/commit/65e1b333e5f20a9f5ad42eb416afeae435d3a04e), with three new semantics for Direct3D9 effects:
   * `TRACKTIME` -- track position in seconds
   * `TRACKDURATION` -- track duration in seconds
