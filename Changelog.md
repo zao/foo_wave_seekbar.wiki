@@ -1,3 +1,8 @@
+### 0.2.37 (2013/05/13)
+* Moved playback notifications out of individual elements, will have less overhead if using more than one waveform seekbar.
+* Implemented the popular request to clear out waveforms for forbidden and unscannable tracks and streams.
+* Removed pre-emptive scanning of the next track for now.
+
 ### 0.2.36.1 (2013/05/04)
 * [Restore display of color choice in configuration](https://github.com/zao/foo_wave_seekbar/commit/79540b810201678bd463cbe4cf7e6ff7926a2876).
 * Fix frontend mismatch for Direct2D in briefly released 0.2.36.
