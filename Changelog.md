@@ -1,3 +1,6 @@
+### 0.2.38 (2013/05/19)
+* [Ensure that replaygain data is updated for the frontends on track change](https://github.com/zao/foo_wave_seekbar/commit/759052a1e6de007c8059d1797492830b5f09e90f).
+
 ### 0.2.37 (2013/05/13)
 * Moved playback notifications out of individual elements, will have less overhead if using more than one waveform seekbar.
 * Implemented the popular request to clear out waveforms for forbidden and unscannable tracks and streams.
