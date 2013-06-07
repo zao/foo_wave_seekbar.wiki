@@ -1,3 +1,9 @@
+### 0.2.39 (2013/06/08)
+* Return correct duration for very short tracks.
+* Bundle VC11 runtime with component for now.
+* Load cache data and frontend modules off-thread during startup.
+* Avoid repeated re-initializations of UI panel, thanks to Columns UI being stupid.
+
 ### 0.2.38 (2013/05/19)
 * [Ensure that replaygain data is updated for the frontends on track change](https://github.com/zao/foo_wave_seekbar/commit/759052a1e6de007c8059d1797492830b5f09e90f).
 
