@@ -1,3 +1,7 @@
+### 0.2.39.3 (2013/06/10)
+* [Mixdown results now includes LFE channel with a 0.5 scale factor.](https://github.com/zao/foo_wave_seekbar/commit/1395e0b08f24c8468526e4172e3e96753a92f541)
+* Remove stray debug messages about UI element instantiation.
+
 ### 0.2.39 (2013/06/08)
 * Return correct duration for very short tracks.
 * Bundle VC11 runtime with component for now.
