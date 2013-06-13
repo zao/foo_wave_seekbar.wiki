@@ -1,3 +1,9 @@
+### 0.2.39.6 (2013/06/13)
+* [Avoid blocking startup in quiet mode, prevented the updater from completing.](https://github.com/zao/foo_wave_seekbar/commit/57bcfe6f11440a9453e7a36d4d4624171478dfd1)
+* [Embedded low-overhead tracing that logs interesting events to file if an opt-in monitor program is running.](https://github.com/zao/foo_wave_seekbar/commit/dfdf400a5fb380edfc3fc855e7306f4c9382fcf9)
+* Erase window background on startup to the desired background colour.
+* [Significantly optimized the GDI frontend preparation on track change.](https://github.com/zao/foo_wave_seekbar/commit/3b44f3dd8c3dc31fef18d1bac35722aa81b72cdc)
+
 ### 0.2.39.3 (2013/06/10)
 * [Mixdown results now includes LFE channel with a 0.5 scale factor.](https://github.com/zao/foo_wave_seekbar/commit/1395e0b08f24c8468526e4172e3e96753a92f541)
 * Remove stray debug messages about UI element instantiation.
