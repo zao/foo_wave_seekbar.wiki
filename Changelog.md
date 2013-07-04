@@ -1,6 +1,4 @@
 ### 0.2.40.1 (2013/07/04)
-* Fix momentary stutter occurring every second.
-* Fix stuck seek indicator.
 
 ### 0.2.40 (2013/07/04)
 * Build with Visual Studio 2013 and Boost 1.54.0.
