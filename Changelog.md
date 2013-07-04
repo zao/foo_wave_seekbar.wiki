@@ -1,8 +1,11 @@
+### 0.2.40.1 (2013/07/04)
+* Fix momentary stutter occurring every second.
+* Fix stuck seek indicator.
+
 ### 0.2.40 (2013/07/04)
 * Build with Visual Studio 2013 and Boost 1.54.0.
 * Replace most of the Boost usage with (supposedly) equivalent standard library parts. Functionality _should_ remain the same. Report things that surprise you.
 * Optimize GDI frontend, only redraw changed sections of the window contents.
-* Fix momentary stutter occurring every second.
 * Be more resilient against non-fatal database corruption.
 * Do less work when not playing.
 
