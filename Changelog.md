@@ -1,3 +1,11 @@
+### 0.2.40 (2013/07/04)
+* Build with Visual Studio 2013 and Boost 1.54.0.
+* Replace most of the Boost usage with (supposedly) equivalent standard library parts. Functionality _should_ remain the same. Report things that surprise you.
+* Optimize GDI frontend, only redraw changed sections of the window contents.
+* Fix momentary stutter occurring every second.
+* Be more resilient against non-fatal database corruption.
+* Do less work when not playing.
+
 ### 0.2.39.6 (2013/06/13)
 * [Avoid blocking startup in quiet mode, prevented the updater from completing.](https://github.com/zao/foo_wave_seekbar/commit/57bcfe6f11440a9453e7a36d4d4624171478dfd1)
 * [Embedded low-overhead tracing that logs interesting events to file if an opt-in monitor program is running.](https://github.com/zao/foo_wave_seekbar/commit/dfdf400a5fb380edfc3fc855e7306f4c9382fcf9)
