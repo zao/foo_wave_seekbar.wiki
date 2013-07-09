@@ -1,4 +1,5 @@
-### 0.2.40.1 (2013/07/04)
+### 0.2.40.2 (2013/07/xx)
+* Clear GDI background properly instead of to black for streams and missing waveforms.
 
 ### 0.2.40 (2013/07/04)
 * Build with Visual Studio 2013 and Boost 1.54.0.
