@@ -1,4 +1,5 @@
 ### in progress (2013/09/xx)
+* Revamp of analysis phase, with pre-emption and magic unicorns.
 
 ### 0.2.41 (2013/07/xx)
 * Clear GDI background properly instead of to black for streams and missing waveforms.
