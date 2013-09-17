@@ -1,5 +1,8 @@
-### 0.2.40.2 (2013/07/xx)
+### in progress (2013/09/xx)
+
+### 0.2.41 (2013/07/xx)
 * Clear GDI background properly instead of to black for streams and missing waveforms.
+* Draw each channel in Direct3D 9 as a single triangle instead of a pair of triangles, due to interpolation problems.
 
 ### 0.2.40 (2013/07/04)
 * Build with Visual Studio 2013 and Boost 1.54.0.
