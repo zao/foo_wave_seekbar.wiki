@@ -1,9 +1,14 @@
 ### in progress (2013/09/xx)
 * Revamp of analysis phase, with pre-emption and magic unicorns.
 
-### 0.2.41 (2013/07/xx)
-* Clear GDI background properly instead of to black for streams and missing waveforms.
+### 0.2.41 (2014/01/17)
+* Use libuv for almost all concurrency, watch out for new threading bugs.
+* Restrict the set of files that are considered frontends.
+* Shrink effect editor dialog slightly for netbooks.
+* Scrolling the bar seeks by a minute per notch.
+* Delay-load D3D9/D2D1, only use RGBA8 textures instead of RGBA32F or RGB10A2.
 * Draw each channel in Direct3D 9 as a single triangle instead of a pair of triangles, due to interpolation problems.
+* Clear GDI background properly instead of to black for streams and missing waveforms.
 
 ### 0.2.40 (2013/07/04)
 * Build with Visual Studio 2013 and Boost 1.54.0.
