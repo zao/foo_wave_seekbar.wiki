@@ -2,7 +2,7 @@
 * Revamp of analysis phase, with pre-emption and magic unicorns.
 
 ### 0.2.41 (2014/01/17)
-* Use libuv for almost all concurrency, watch out for new threading bugs.
+* Use libuv for almost all concurrency, it should now run in a limited fashion on Wine; watch out for new threading bugs.
 * Restrict the set of files that are considered frontends.
 * Shrink effect editor dialog slightly for netbooks.
 * Scrolling the bar seeks by a minute per notch.
