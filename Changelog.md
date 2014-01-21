@@ -1,6 +1,9 @@
 ### in progress (2013/09/xx)
 * Revamp of analysis phase, with pre-emption and magic unicorns.
 
+### 0.2.42 (2014/01/21)
+* Implemented adaptive scroll-to-seek intervals, scaling in the same manner as the DUI built-in seekbar.
+
 ### 0.2.41 (2014/01/17)
 * Use libuv for almost all concurrency, it should now run in a limited fashion on Wine; watch out for new threading bugs.
 * Restrict the set of files that are considered frontends.
