@@ -2,7 +2,7 @@
 * Revamp of analysis phase, with pre-emption and magic unicorns.
 
 ### 0.2.x
-* Add config to disable scroll-to-seek
+* Add config to disable scroll-to-seek.
 
 ### 0.2.42 (2014/01/21)
 * Implemented adaptive scroll-to-seek intervals, scaling in the same manner as the DUI built-in seekbar.
