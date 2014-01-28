@@ -1,8 +1,9 @@
 ### long-term progress
 * Revamp of analysis phase, with pre-emption and magic unicorns.
 
-### 0.2.x
-* Add config to disable scroll-to-seek.
+### 0.2.43 (2014/01/28)
+* Add config to disable scroll-to-seek in advanced preferences.
+* Make Ctrl-Drag to render to clipboard actually render to clipboard.
 
 ### 0.2.42 (2014/01/21)
 * Implemented adaptive scroll-to-seek intervals, scaling in the same manner as the DUI built-in seekbar.
