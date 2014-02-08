@@ -1,6 +1,12 @@
 ### long-term progress
 * Revamp of analysis phase, with pre-emption and magic unicorns.
 
+### 0.2.45 (2014/02/08)
+* Mitigate assorted state corruption.
+
+### 0.2.44 (2014/02/01)
+* Flip channel order for D3D mode, was accidentally reversed.
+
 ### 0.2.43 (2014/01/28)
 * Add config to disable scroll-to-seek in advanced preferences.
 * Make Ctrl-Drag to render to clipboard actually render to clipboard.
