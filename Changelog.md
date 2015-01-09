@@ -1,6 +1,11 @@
 ### long-term progress
 * Revamp of analysis phase, with pre-emption and magic unicorns.
 
+### 0.2.45.1 (2015/01/09)
+* Thread pool backend replaced, preparation for pre-emptible scans.
+* Direct2D made DPI-aware, no more blur.
+* Improved Wine compatibility.
+
 ### 0.2.45 (2014/02/08)
 * Mitigate assorted state corruption.
 
